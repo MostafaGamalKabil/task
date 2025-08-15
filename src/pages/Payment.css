@@ -1,0 +1,140 @@
+/* Payment.css */
+.payment-page {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  align-items: flex-start;
+  justify-content: space-evenly;
+  padding-top: 120px;
+  
+}
+
+
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-bottom: 30px;
+}
+
+.form-section select {
+    width: 100%;
+}
+
+.two-inputs {
+  display: flex;
+  gap: 15px;
+}
+
+ select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex: 1;
+}
+
+.checkbox input{
+
+    margin-right: 5px;
+
+}
+
+.card-select {
+  display: flex;
+  gap: 10px;
+}
+
+.product-info {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.product-info img {
+  width: 120px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.product-info h5 {
+    line-height: 20px;
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.discount {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.discount input.discount_input {
+    width: 300px;
+    height: 50px;
+    padding-left: 10px;
+    background-color: #E9E9E9;
+  border: none;
+  border-radius: 5px;
+}
+
+.discount button {
+  background: #15CF74;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 5px;
+  cursor: pointer;
+   box-shadow: 0 10px 20px #00000026;
+}
+
+.price-details p {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.price-details .total {
+  font-weight: normal;
+}
+
+.pay-btn-section {
+  margin-top: 150px;
+  text-align: center;
+  
+
+}
+
+.pay-btn-section .sub_total {
+display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.pay-btn {
+  width: 100%;
+  background: #15CF74;
+  color: white;
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.payment-right .copy_right {
+    text-align: center;
+
+    border-bottom: 1px solid;
+    width: fit-content;
+    margin:15px auto auto;
+}
